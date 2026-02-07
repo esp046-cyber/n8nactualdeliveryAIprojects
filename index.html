@@ -1052,915 +1052,649 @@ If consistently slow (>10s):
                 </div>
             </div>
         </div>
-        <div id="training" class="tab-content">
+        <!-- SLA TEMPLATES -->
+        <div id="sla" class="tab-content">
             <div class="card">
-                <h2>📚 Step-by-Step Training Scripts</h2>
-                <p style="color: #95e1d3; margin-bottom: 2%;">Complete client walkthrough templates for all skill levels</p>
+                <h2>📋 Service Level Agreement (SLA) Templates</h2>
 
-                <div class="script-card">
-                    <h3>Training Module 1: Dashboard Navigation (10 min)</h3>
-                    <div class="script-meta">
-                        <span class="badge">Beginner</span>
-                        <span class="badge time">10 min</span>
-                    </div>
-                    <div class="script-text" id="train1">TRAINING SCRIPT: Dashboard Navigation
+                <div style="background: rgba(78, 205, 196, 0.05); border: 2px solid #4ecdc4; padding: 3%; margin: 2% 0; border-radius: 8px;">
+                    <h3>Standard SLA Template</h3>
+                    <div class="code" id="sla-template">SERVICE LEVEL AGREEMENT
+Project: [Client Name] - n8n AI Automation
+Provider: [Your Agency Name]
+Effective: [Date]
 
-[Screen recording starts at login page]
+━━━ 1. SERVICE SCOPE ━━━
+Covered Services:
+✓ Workflow maintenance & monitoring
+✓ Bug fixes and error resolution
+✓ Security updates and patches
+✓ Performance optimization
+✓ Technical support via email/Slack
 
-Welcome! I'm going to show you how to navigate your n8n automation dashboard. This will take about 10 minutes.
+Not Covered:
+✗ New workflow development (billed separately)
+✗ Third-party service outages
+✗ Client-caused configuration errors
+✗ After-hours emergencies (unless Platinum tier)
 
-━━━ SECTION 1: LOGGING IN (1 min) ━━━
-Your URL: https://[your-domain].com
-Username: [client@email.com]
-Password: Check LastPass/1Password shared folder
+━━━ 2. RESPONSE TIMES ━━━
 
-[Login and show dashboard]
-This is your home screen. You'll spend most time in 3 areas:
+Priority 1 - CRITICAL (System Down):
+- First Response: 4 business hours
+- Resolution Target: 24 hours
+- Examples: Complete workflow failure, security breach
 
-━━━ SECTION 2: WORKFLOWS TAB (3 min) ━━━
-[Click Workflows in sidebar]
+Priority 2 - HIGH (Major Impact):
+- First Response: 8 business hours
+- Resolution Target: 48 hours
+- Examples: 50%+ executions failing, performance degraded
 
-This shows all your automation workflows. You have [X] workflows:
+Priority 3 - MEDIUM (Minor Impact):
+- First Response: 24 business hours
+- Resolution Target: 5 business days
+- Examples: Individual workflow errors, minor bugs
 
-1. "[Workflow Name]" - ACTIVE (green toggle)
-   Purpose: [What it does]
-   Runs: [When it triggers]
+Priority 4 - LOW (Enhancement):
+- First Response: 5 business days
+- Resolution Target: 30 days
+- Examples: Feature requests, optimization suggestions
 
-[Click into first workflow]
-This is the workflow canvas. Each box is a "node" - a step in the process.
-- Click any node to see what it does
-- Hover to see connections
-- Don't change anything yet - just explore!
+Business Hours: Monday-Friday, 9am-5pm [Timezone]
 
-[Return to Workflows list]
+━━━ 3. UPTIME GUARANTEE ━━━
+Target: 99.5% monthly uptime
+Measurement: Excludes scheduled maintenance
+Scheduled Maintenance: Max 4 hours/month, notified 48hrs advance
 
-━━━ SECTION 3: EXECUTIONS TAB (4 min) ━━━
-[Click Executions]
+━━━ 4. PERFORMANCE TARGETS ━━━
+- Workflow execution success rate: >98%
+- Average response time: <3 seconds
+- API error rate: <2%
 
-This is your activity log. Every time a workflow runs, you see it here.
+━━━ 5. SUPPORT CHANNELS ━━━
+Primary: support@[agency].com
+Secondary: Slack #support channel
+Emergency: [Phone] (Critical issues only)
 
-Green checkmark = Success
-Red X = Failed (we'll cover troubleshooting later)
-Gray clock = Currently running
-
-[Click a successful execution]
-See this? It shows you:
-- When it ran (timestamp)
-- Which workflow
-- Input data (what went in)
-- Output data (what came out)
-- Time taken
-
-[Show how to filter]
-Use these filters to find specific runs:
-- Filter by workflow
-- Filter by status (success/error)
-- Filter by date range
-
-━━━ SECTION 4: CREDENTIALS TAB (1 min) ━━━
-[Click Settings → Credentials]
-
-⚠️ IMPORTANT: These are your API keys. They're encrypted and hidden.
-
-Never share these!
-Never delete these!
-If you see "Expired" - notify me immediately
-
-━━━ SECTION 5: QUICK TIPS (1 min) ━━━
-✓ Check Executions daily for first week
-✓ Bookmark this URL
-✓ Don't panic if you see red - most errors are temporary
-✓ Before making ANY changes, call/email me
-
-━━━ YOUR TURN ━━━
-Practice Task:
-1. Find a successful execution from today
-2. Open it and tell me what the input data was
-3. Reply to this email with your answer
-
-Questions? Reply or schedule a call: [calendar link]
-
-Next: Training Module 2 (Making Simple Changes)</div>
-                    <button class="copy-btn" onclick="copyScript('train1')">📋 Copy Script</button>
+━━━ 6. TERMINATION ━━━
+Notice Period: 30 days written notice
+Final Deliverables: Complete workflow export, documentation</div>
+                    <button class="copy-btn" onclick="copyScript('sla-template')">📋 Copy SLA Template</button>
                 </div>
 
-                <div class="script-card">
-                    <h3>Training Module 2: Making Safe Changes (15 min)</h3>
-                    <div class="script-meta">
-                        <span class="badge">Intermediate</span>
-                        <span class="badge time">15 min</span>
-                    </div>
-                    <div class="script-text" id="train2">TRAINING SCRIPT: Making Safe Changes
-
-Prerequisites: Complete Module 1 first
-
-━━━ THE GOLDEN RULE ━━━
-ALWAYS duplicate before editing. No exceptions.
-
-━━━ SECTION 1: DUPLICATING A WORKFLOW (2 min) ━━━
-[Open Workflows tab]
-[Hover over workflow name]
-
-See the "..." menu? Click it.
-Select "Duplicate"
-
-[Show duplicate created]
-Notice it's named "[Original] copy" and is INACTIVE (gray toggle)
-
-This is your safe sandbox. You can break this all you want!
-
-━━━ SECTION 2: EDITING TEXT IN NODES (5 min) ━━━
-[Open duplicate workflow]
-[Click a node with editable text, like email message]
-
-Let's change this email message text.
-
-Current: "Your order has been processed"
-New: "Your order has been processed successfully! 🎉"
-
-[Edit the text field]
-[DON'T save yet]
-
-Now here's the critical step: TESTING
-
-[Click "Execute node" button]
-[Show test output]
-
-See? It worked! The test output shows your new message.
-
-⚠️ Testing vs. Saving:
-- "Execute node" = Test (doesn't affect live workflow)
-- "Save" button = Makes it permanent
-- Always test BEFORE saving!
-
-[Click Save]
-
-━━━ SECTION 3: CHANGING SCHEDULE TIMING (4 min) ━━━
-[Click Schedule Trigger node]
-
-Current: Runs every 1 hour
-Let's change to every 2 hours
-
-[Click "Add Cron Expression" or timing selector]
-[Show how to adjust]
-[Test node]
-
-Common schedules:
-- Every 15 min: */15 * * * *
-- Every hour: 0 * * * *
-- Every day 9am: 0 9 * * *
-- Every Monday 9am: 0 9 * * 1
-
-━━━ SECTION 4: ACTIVATING YOUR CHANGES (3 min) ━━━
-Your tested duplicate is ready. Now we switch it to production.
-
-Step-by-step:
-1. Go to original workflow → Toggle OFF (deactivate)
-2. Go to your duplicate → Toggle ON (activate)
-3. Rename duplicate to remove "copy"
-4. Watch Executions tab for 1 hour
-5. If all good, delete the old workflow
-
-[Show each step]
-
-━━━ SECTION 5: WHAT YOU CAN SAFELY CHANGE ━━━
-✅ Safe to edit yourself:
-   - Message text and formatting
-   - Email subject lines
-   - Schedule timing (hourly, daily, etc.)
-   - Filter conditions (with careful testing)
-   - Webhook response messages
-
-❌ Request my help for:
-   - Adding new API integrations
-   - Changing workflow structure
-   - Modifying credentials
-   - Database queries
-   - Complex IF/THEN logic
-
-━━━ YOUR TURN ━━━
-Practice Task:
-1. Duplicate the "[Workflow Name]" workflow
-2. Change the schedule to run every 30 minutes
-3. Test it
-4. Send me a screenshot before activating
-
-Great job! You now know 80% of daily n8n operations.
-
-Next: Module 3 (Understanding Errors)</div>
-                    <button class="copy-btn" onclick="copyScript('train2')">📋 Copy Script</button>
-                </div>
-
-                <div class="script-card">
-                    <h3>Training Module 3: Understanding & Fixing Errors (12 min)</h3>
-                    <div class="script-meta">
-                        <span class="badge">Intermediate</span>
-                        <span class="badge time">12 min</span>
-                    </div>
-                    <div class="script-text" id="train3">TRAINING SCRIPT: Understanding Errors
-
-Most errors are simple. Let's learn to diagnose them.
-
-━━━ SECTION 1: READING ERROR MESSAGES (3 min) ━━━
-[Open Executions tab with failed run]
-[Click red execution]
-
-Anatomy of an error:
-1. Red node = where it broke
-2. Error message = why it broke
-3. Input data = what it tried to process
-
-[Point to each element]
-
-Common error patterns:
-- "429" = Too many requests (slow down)
-- "401/403" = Authentication failed (API key issue)
-- "Timeout" = Took too long (increase timeout)
-- "Invalid JSON" = Data format problem
-
-━━━ SECTION 2: SELF-FIXABLE ERRORS (5 min) ━━━
-
-ERROR TYPE 1: Rate Limit (429)
-[Show example]
-Fix: Open Schedule Trigger → Change from every 5 min to every 15 min
-[Demonstrate]
-
-ERROR TYPE 2: Temporary Service Outage
-[Show example]
-Fix: Click "Retry execution" button
-[Show retry button]
-If it works = problem solved!
-
-ERROR TYPE 3: Missing Data
-Error says: "Cannot read property 'email' of undefined"
-[Show example]
-This means the previous node didn't provide an email field
-Fix: Check previous node's output → Verify data exists
-
-[Show how to check node output]
-
-━━━ SECTION 3: WHEN TO CONTACT SUPPORT (2 min) ━━━
-
-Call/email me immediately if you see:
-- "API key invalid" (credential issue)
-- Multiple failures in a row (systematic problem)  
-- "Database connection failed" (infrastructure)
-- Anything mentioning "credential" or "authentication"
-
-DON'T try to fix credentials yourself!
-
-━━━ SECTION 4: ERROR PREVENTION (2 min) ━━━
-
-Best practices:
-✓ Monitor Executions daily
-✓ Set up Slack/email alerts (already configured)
-✓ Don't ignore small errors - they compound
-✓ Keep a log of when errors started (helps debugging)
-
-Your error notification settings:
-- Slack: #n8n-alerts channel
-- Email: [your@email.com]
-- SMS: [if configured]
-
-━━━ YOUR TURN ━━━
-Next time you see a red execution:
-1. Click it
-2. Read the error message
-3. Screenshot it
-4. Check if it's in the "self-fixable" list above
-5. If yes → try fix
-6. If no → forward screenshot to me
-
-You're now equipped to handle 70% of errors yourself!
-
-Next: Module 4 (Advanced: Building Your Own Workflows)</div>
-                    <button class="copy-btn" onclick="copyScript('train3')">📋 Copy Script</button>
-                </div>
-
-                <div class="highlight">
-                    <h3>📹 Video Recording Best Practices</h3>
-                    <ul style="margin-top: 1%; font-size: 0.9rem;">
-                        <li><strong>Tools:</strong> Loom (easiest), OBS Studio (advanced), Zoom recording</li>
-                        <li><strong>Setup:</strong> Clean browser tabs, zoom interface to 125%, hide sensitive data</li>
-                        <li><strong>Pacing:</strong> Pause 2-3 seconds between clicks so client can follow</li>
-                        <li><strong>Voice:</strong> Speak slower than normal, avoid jargon, explain acronyms</li>
-                        <li><strong>Length:</strong> Max 15 minutes per video - break long topics into series</li>
-                        <li><strong>Editing:</strong> Use Loom's trim feature to remove dead air and mistakes</li>
-                    </ul>
-                </div>
-
-                <div class="warning">
-                    <strong>🎯 Training Completion Checklist:</strong><br>
-                    □ Client can log in independently<br>
-                    □ Client can check execution status<br>
-                    □ Client can duplicate & test changes<br>
-                    □ Client knows when to contact support<br>
-                    □ Client has bookmarked dashboard & docs
-                </div>
-            </div>
-        </div>
-        <div id="videos" class="tab-content">
-            <div class="card">
-                <h2>🎥 Loom Video Script Templates</h2>
-                <p style="color: #95e1d3; margin-bottom: 2%;">Copy, customize, and record professional handover videos</p>
-
-                <div class="script-card">
-                    <h3>Script 1: Project Overview (5-7 min)</h3>
-                    <div class="script-meta">
-                        <span class="badge">Essential</span>
-                        <span class="badge time">5-7 min</span>
-                    </div>
-                    <div class="script-text" id="script1">[Open n8n dashboard]
-
-Hi [Client Name]! Welcome to your n8n AI automation system. I'm [Your Name], and I built this workflow to [solve their specific problem].
-
-[Show workflow canvas]
-This is your main workflow called "[Workflow Name]". Let me walk you through what happens:
-
-1. TRIGGER: The workflow starts when [describe trigger - webhook, schedule, email, etc.]
-   - Show me clicking the test button
-   - Point to where they can see logs
-
-2. PROCESSING: Then it sends the data to [AI provider]
-   - Open the node settings
-   - "See this API key? It's safely stored in credentials - never visible"
-   - Show example input/output
-
-3. ACTION: Finally, it [describe the action - sends email, updates database, etc.]
-   - Demonstrate a live test
-   - Show the result in their system
-
-[Go to Executions tab]
-This is your command center. Every time the workflow runs, you'll see it here:
-- Green = success
-- Red = failed (and you'll get notified)
-- Click any execution to see exactly what happened
-
-[Show Settings]
-Your account email is [email]. Password is in the secure doc I sent.
-
-If anything breaks, click this button [point to help], check the error message, and email me at [support email].
-
-Questions? Reply to the handover email. Let's schedule a 15-min check-in next week!
-
-[End with confidence]
-You've got this! This system will save you [X hours/week]. Excited to see it in action!</div>
-                    <button class="copy-btn" onclick="copyScript('script1')">📋 Copy Script</button>
-                </div>
-
-                <div class="script-card">
-                    <h3>Script 2: Troubleshooting Guide (3-4 min)</h3>
-                    <div class="script-meta">
-                        <span class="badge">Important</span>
-                        <span class="badge time">3-4 min</span>
-                    </div>
-                    <div class="script-text" id="script2">[Open Executions tab with a failed run]
-
-Hey team! Let's cover what to do when something goes wrong.
-
-[Point to red execution]
-See this red execution? Don't panic. Click it to see details.
-
-COMMON ISSUE #1: API Rate Limit
-- Error says "429 Too Many Requests"
-- Fix: Go to Schedule trigger, change from "Every 5 minutes" to "Every 15 minutes"
-- [Show how to edit]
-
-COMMON ISSUE #2: Invalid API Key
-- Error says "401 Unauthorized" or "API key invalid"
-- Fix: Settings → Credentials → [AI Provider] → Reconnect
-- [Demonstrate clicking through]
-- If still broken, email me - don't try to fix credentials yourself
-
-COMMON ISSUE #3: Webhook Not Receiving Data
-- Check the webhook URL is correct in your external system
-- [Show webhook URL location]
-- Test it manually: [Show test button]
-
-[Show notification settings]
-You're set up to get Slack alerts when workflows fail. Don't ignore them!
-
-90% of issues are fixed by:
-1. Checking the error message
-2. Trying the "Execute node" button to test
-3. Reaching out if stuck
-
-I respond to support emails within 4 hours on weekdays. Your system has 99% uptime - failures are rare!
-
-Keep this video bookmarked. You'll be a pro in no time!</div>
-                    <button class="copy-btn" onclick="copyScript('script2')">📋 Copy Script</button>
-                </div>
-
-                <div class="script-card">
-                    <h3>Script 3: Making Changes Safely (4-5 min)</h3>
-                    <div class="script-meta">
-                        <span class="badge time">4-5 min</span>
-                    </div>
-                    <div class="script-text" id="script3">[Open workflow]
-
-Quick guide on modifying your workflow safely!
-
-RULE #1: Always duplicate before editing
-[Show workflow menu → Duplicate]
-"I'm naming this 'Test Version' so I know it's safe to experiment"
-
-[Make a simple change in the duplicate]
-Let's say you want to change this message text...
-- Click the node
-- Edit the text field
-- Click "Execute node" to test
-- See? It worked!
-
-RULE #2: Use the test environment
-[Point to test webhook vs production webhook]
-Test versions use this test URL. Production uses this one.
-
-When you're happy with changes:
-1. Deactivate the OLD workflow (click the toggle)
-2. Activate your NEW workflow
-3. Monitor executions for 1 hour
-4. Delete the old version if everything works
-
-RULE #3: Never delete credentials
-[Show credentials panel]
-These are shared across ALL workflows. Deleting breaks everything.
-
-WHAT TO CHANGE YOURSELF:
-✅ Message text and formatting
-✅ Schedule timing
-✅ Filter conditions (with testing)
-
-WHAT TO REQUEST FROM ME:
-❌ Adding new API integrations
-❌ Changing data structure
-❌ Complex logic modifications
-
-[Show version control]
-Download workflow backup: Menu → Download
-I keep all versions backed up, but you should too!
-
-Questions about specific changes? Email me the workflow name + what you want to change. I'll advise or do it for you.
-
-You're empowered to make safe edits. When in doubt, duplicate and test!</div>
-                    <button class="copy-btn" onclick="copyScript('script3')">📋 Copy Script</button>
-                </div>
-
-                <div class="highlight">
-                    <strong>Recording Tips:</strong>
-                    <ul style="margin-left: 5%; margin-top: 1%;">
-                        <li>Use Loom browser extension for easy recording</li>
-                        <li>Turn on webcam for personal connection</li>
-                        <li>Speak slowly and pause between sections</li>
-                        <li>Show, don't just tell - click through each step</li>
-                        <li>End with clear next steps</li>
-                    </ul>
-                </div>
+                <h3 style="margin-top: 3%;">SLA Tier Comparison</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Basic</th>
+                            <th>Standard</th>
+                            <th>Premium</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Critical Response</td>
+                            <td class="status-warning">8 hours</td>
+                            <td class="status-good">4 hours</td>
+                            <td class="status-good">2 hours</td>
+                        </tr>
+                        <tr>
+                            <td>Support Hours</td>
+                            <td>Business hours</td>
+                            <td>Business hours</td>
+                            <td class="status-good">24/7</td>
+                        </tr>
+                        <tr>
+                            <td>Uptime SLA</td>
+                            <td>99%</td>
+                            <td>99.5%</td>
+                            <td class="status-good">99.9%</td>
+                        </tr>
+                        <tr>
+                            <td>Monthly Cost</td>
+                            <td>$500</td>
+                            <td>$1,200</td>
+                            <td>$2,500</td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
         </div>
 
-        <!-- EMAIL TEMPLATES -->
-        <div id="emails" class="tab-content">
+        <!-- ROI DASHBOARD -->
+        <div id="roi" class="tab-content">
             <div class="card">
-                <h2>📧 Client Email Templates</h2>
+                <h2>📈 ROI Dashboard & Metrics</h2>
+                <p style="color: #95e1d3; margin-bottom: 2%;">Demonstrate value to clients with data</p>
 
-                <div class="email-template">
-                    <div class="email-subject">Subject: Your n8n AI Project is Live! 🚀</div>
-                    <div class="script-text">Hi [Client Name],
-
-Exciting news - your n8n AI automation is now live and running in production!
-
-**Access Details:**
-Dashboard: https://[your-domain].com
-Username: [email]
-Password: [Use password manager link]
-
-**What's Been Delivered:**
-✅ [Workflow Name] - [Brief description]
-✅ [X] AI-powered automations
-✅ Integrated with: [List systems]
-✅ Monitoring & alerts configured
-✅ Documentation & video walkthrough
-
-**Next Steps:**
-1. Watch the overview video (7 min): [Loom link]
-2. Test the system with sample data
-3. Schedule 30-min training call: [Calendar link]
-
-**Quick Start:**
-The workflow runs automatically [every X hours / when Y happens]. You'll receive Slack notifications for any issues. Check the Executions tab daily for the first week to build confidence.
-
-**Support:**
-- Response time: 4 hours (weekdays)
-- Emergency contact: [phone]
-- Documentation: [Link to guide]
-
-**Monthly Costs:**
-- API usage: ~$[X]
-- Hosting: $[Y]
-- Maintenance: $[Z]
-Total: $[Total]/month
-
-You're saving an estimated [X hours/week]! Let me know if you have any questions.
-
-Excited to see this in action!
-
-Best,
-[Your Name]
-[Company]
-[Contact info]</div>
-                    <button class="copy-btn" onclick="copyScript('email1')">📋 Copy Template</button>
-                </div>
-
-                <div class="email-template">
-                    <div class="email-subject">Subject: Weekly Check-in: Your n8n Workflows Performance</div>
-                    <div class="script-text">Hi [Client Name],
-
-Your weekly automation report for [Date Range]:
-
-**Performance Metrics:**
-- Total executions: [X]
-- Success rate: [X]%
-- Average response time: [X]s
-- API calls used: [X] ([X]% of monthly limit)
-
-**Highlights:**
-✅ Processed [X] requests automatically
-✅ Zero downtime this week
-✅ Saved approximately [X] hours of manual work
-
-**Recommendations:**
-[If applicable, suggest optimizations or flag any concerns]
-
-**Upcoming:**
-[Any scheduled maintenance or updates]
-
-Everything running smoothly! Let me know if you need anything.
-
-Best,
-[Your Name]</div>
-                    <button class="copy-btn" onclick="copyScript('email2')">📋 Copy Template</button>
-                </div>
-
-                <div class="email-template">
-                    <div class="email-subject">Subject: [URGENT] Workflow Issue Detected & Resolved</div>
-                    <div class="script-text">Hi [Client Name],
-
-I wanted to give you a heads-up about a brief issue with your [Workflow Name].
-
-**What Happened:**
-[Time]: Workflow started failing due to [specific reason]
-
-**Impact:**
-- [X] executions affected
-- Duration: [X] minutes
-- [Any customer-facing impact]
-
-**Resolution:**
-✅ Issue identified at [time]
-✅ Fixed by [action taken]
-✅ Workflow resumed normal operation at [time]
-✅ Backlog processed automatically
-
-**Root Cause:**
-[Explain in plain terms what went wrong]
-
-**Prevention:**
-I've implemented [monitoring/fix] to prevent this in the future.
-
-**Your Action Required:**
-None - everything is back to normal. I'll monitor closely for the next 24 hours.
-
-Sorry for any inconvenience! Please reach out if you have concerns.
-
-Best,
-[Your Name]</div>
-                    <button class="copy-btn" onclick="copyScript('email3')">📋 Copy Template</button>
-                </div>
-
-                <div class="email-template">
-                    <div class="email-subject">Subject: Ready to Scale? Workflow Optimization Proposal</div>
-                    <div class="script-text">Hi [Client Name],
-
-Your workflows are performing great! I've been analyzing usage and see opportunity to optimize.
-
-**Current State:**
-- Processing [X] requests/day
-- API costs: $[X]/month
-- Manual interventions: [X]/week
-
-**Proposed Improvements:**
-1. [Optimization 1]: [Benefit - reduce cost by X% / save Y hours]
-2. [Optimization 2]: [Benefit]
-3. [Optimization 3]: [Benefit]
-
-**Investment:**
-- Development: [X] hours at $[rate] = $[total]
-- New monthly cost: $[X] (vs current $[Y])
-- Break-even: [X] months
-
-**ROI:**
-Monthly savings: $[X]
-Annual savings: $[X]
-
-**Timeline:**
-Implementation: [X] weeks
-Zero downtime deployment
-
-Interested? Let's schedule 20 minutes to discuss: [Calendar link]
-
-No pressure - your current setup works perfectly. This is just an opportunity I wanted to share!
-
-Best,
-[Your Name]</div>
-                    <button class="copy-btn" onclick="copyScript('email4')">📋 Copy Template</button>
-                </div>
-            </div>
-        </div>
-
-        <!-- MAINTENANCE CALENDAR -->
-        <div id="calendar" class="tab-content">
-            <div class="card">
-                <h2>📅 Maintenance Schedule</h2>
-                <p style="color: #95e1d3; margin-bottom: 2%;">Recurring tasks to keep workflows healthy</p>
-
-                <h3>Daily Tasks</h3>
-                <div class="calendar">
-                    <div class="cal-item urgent">
-                        <div class="cal-frequency">DAILY</div>
-                        <h4 style="color: #ff6b6b; margin-bottom: 1%;">Check Failed Executions</h4>
-                        <p style="font-size: 0.85rem;">Review any red executions in dashboard. Investigate and resolve within 2 hours.</p>
+                <h3>Interactive ROI Calculator</h3>
+                <div style="background: linear-gradient(135deg, rgba(78, 205, 196, 0.1), rgba(255, 107, 107, 0.1)); border: 2px solid #4ecdc4; border-radius: 10px; padding: 3%; margin: 2% 0; text-align: center;">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3%; margin-bottom: 2%;">
+                        <div>
+                            <label style="color: #95e1d3; font-size: 0.9rem;">Manual hours saved/month:</label>
+                            <input type="number" id="hoursSaved" value="40" oninput="calculateROI()" style="width: 100%; padding: 2%; background: rgba(10,10,15,0.8); border: 1px solid #4ecdc4; color: #fff; border-radius: 5px; margin-top: 1%;">
+                        </div>
+                        <div>
+                            <label style="color: #95e1d3; font-size: 0.9rem;">Employee hourly cost ($):</label>
+                            <input type="number" id="employeeCost" value="50" oninput="calculateROI()" style="width: 100%; padding: 2%; background: rgba(10,10,15,0.8); border: 1px solid #4ecdc4; color: #fff; border-radius: 5px; margin-top: 1%;">
+                        </div>
                     </div>
-                    <div class="cal-item urgent">
-                        <div class="cal-frequency">DAILY</div>
-                        <h4 style="color: #ff6b6b; margin-bottom: 1%;">Monitor API Usage</h4>
-                        <p style="font-size: 0.85rem;">Verify costs are within expected range. Alert client if approaching limits.</p>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3%; margin-bottom: 2%;">
+                        <div>
+                            <label style="color: #95e1d3; font-size: 0.9rem;">Monthly automation cost ($):</label>
+                            <input type="number" id="automationCost" value="500" oninput="calculateROI()" style="width: 100%; padding: 2%; background: rgba(10,10,15,0.8); border: 1px solid #4ecdc4; color: #fff; border-radius: 5px; margin-top: 1%;">
+                        </div>
+                        <div>
+                            <label style="color: #95e1d3; font-size: 0.9rem;">Setup cost ($):</label>
+                            <input type="number" id="setupCostROI" value="4000" oninput="calculateROI()" style="width: 100%; padding: 2%; background: rgba(10,10,15,0.8); border: 1px solid #4ecdc4; color: #fff; border-radius: 5px; margin-top: 1%;">
+                        </div>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2%; margin-top: 3%;">
+                        <div>
+                            <div style="font-size: 2rem; color: #4ecdc4; font-weight: bold; text-shadow: 0 0 10px rgba(78, 205, 196, 0.3);">$<span id="monthlySavings">0</span></div>
+                            <div style="color: #95e1d3; font-size: 0.9rem; margin-top: 1%;">Monthly Savings</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 2rem; color: #4ecdc4; font-weight: bold; text-shadow: 0 0 10px rgba(78, 205, 196, 0.3);"><span id="paybackMonths">0</span> mo</div>
+                            <div style="color: #95e1d3; font-size: 0.9rem; margin-top: 1%;">Payback Period</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 2rem; color: #4ecdc4; font-weight: bold; text-shadow: 0 0 10px rgba(78, 205, 196, 0.3);"><span id="annualROI">0</span>%</div>
+                            <div style="color: #95e1d3; font-size: 0.9rem; margin-top: 1%;">Annual ROI</div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 3%; background: rgba(78, 205, 196, 0.1); padding: 2%; border-radius: 5px;">
+                        <strong style="color: #4ecdc4;">Year 1 Net Savings:</strong>
+                        <span style="font-size: 1.3rem; color: #fff; margin-left: 2%;">$<span id="year1Net">0</span></span>
                     </div>
                 </div>
 
-                <h3>Weekly Tasks</h3>
-                <div class="calendar">
-                    <div class="cal-item">
-                        <div class="cal-frequency">WEEKLY</div>
-                        <h4 style="color: #4ecdc4; margin-bottom: 1%;">Performance Report</h4>
-                        <p style="font-size: 0.85rem;">Send client weekly metrics: success rate, execution count, cost summary.</p>
-                    </div>
-                    <div class="cal-item">
-                        <div class="cal-frequency">WEEKLY</div>
-                        <h4 style="color: #4ecdc4; margin-bottom: 1%;">Backup Workflows</h4>
-                        <p style="font-size: 0.85rem;">Export all workflows as JSON. Store in version control (GitHub).</p>
-                    </div>
-                    <div class="cal-item">
-                        <div class="cal-frequency">WEEKLY</div>
-                        <h4 style="color: #4ecdc4; margin-bottom: 1%;">Check Logs</h4>
-                        <p style="font-size: 0.85rem;">Review error logs for patterns. Preempt issues before they become critical.</p>
-                    </div>
-                </div>
-
-                <h3>Monthly Tasks</h3>
-                <div class="calendar">
-                    <div class="cal-item">
-                        <div class="cal-frequency">MONTHLY</div>
-                        <h4 style="color: #4ecdc4; margin-bottom: 1%;">Update Dependencies</h4>
-                        <p style="font-size: 0.85rem;">Update n8n to latest stable version. Test in staging environment first.</p>
-                    </div>
-                    <div class="cal-item">
-                        <div class="cal-frequency">MONTHLY</div>
-                        <h4 style="color: #4ecdc4; margin-bottom: 1%;">Credential Audit</h4>
-                        <p style="font-size: 0.85rem;">Verify all API keys are valid. Rotate credentials if needed for security.</p>
-                    </div>
-                    <div class="cal-item">
-                        <div class="cal-frequency">MONTHLY</div>
-                        <h4 style="color: #4ecdc4; margin-bottom: 1%;">Cost Analysis</h4>
-                        <p style="font-size: 0.85rem;">Compare actual vs projected costs. Identify optimization opportunities.</p>
-                    </div>
-                    <div class="cal-item">
-                        <div class="cal-frequency">MONTHLY</div>
-                        <h4 style="color: #4ecdc4; margin-bottom: 1%;">Database Backup</h4>
-                        <p style="font-size: 0.85rem;">Export complete database snapshot. Store securely off-site.</p>
-                    </div>
-                </div>
-
-                <h3>Quarterly Tasks</h3>
-                <div class="calendar">
-                    <div class="cal-item">
-                        <div class="cal-frequency">QUARTERLY</div>
-                        <h4 style="color: #4ecdc4; margin-bottom: 1%;">Security Review</h4>
-                        <p style="font-size: 0.85rem;">Audit permissions, check for vulnerabilities, update SSL certificates.</p>
-                    </div>
-                    <div class="cal-item">
-                        <div class="cal-frequency">QUARTERLY</div>
-                        <h4 style="color: #4ecdc4; margin-bottom: 1%;">Performance Optimization</h4>
-                        <p style="font-size: 0.85rem;">Analyze slow workflows. Refactor inefficient nodes. Reduce API calls.</p>
-                    </div>
-                    <div class="cal-item">
-                        <div class="cal-frequency">QUARTERLY</div>
-                        <h4 style="color: #4ecdc4; margin-bottom: 1%;">Client Review Meeting</h4>
-                        <p style="font-size: 0.85rem;">Discuss performance, gather feedback, propose enhancements.</p>
-                    </div>
-                </div>
-
-                <div class="warning">
-                    <strong>⏰ Set Reminders:</strong> Use Google Calendar, Notion, or project management tool to automate these task reminders.
-                </div>
-
-                <div class="highlight">
-                    <strong>Estimated Time Investment:</strong><br>
-                    Daily: 15-20 min/day<br>
-                    Weekly: 1-2 hours/week<br>
-                    Monthly: 3-4 hours/month<br>
-                    Quarterly: 4-6 hours/quarter
-                </div>
-            </div>
-        </div>
-
-        <!-- PERFORMANCE BENCHMARKS -->
-        <div id="benchmarks" class="tab-content">
-            <div class="card">
-                <h2>📊 Performance Benchmarks</h2>
-                <p style="color: #95e1d3; margin-bottom: 2%;">Industry standards and target metrics</p>
-
-                <h3>Execution Metrics</h3>
+                <h3 style="margin-top: 3%;">Key Performance Indicators</h3>
                 <table>
                     <thead>
                         <tr>
                             <th>Metric</th>
-                            <th>Target</th>
-                            <th>Good</th>
-                            <th>Needs Work</th>
+                            <th>Before</th>
+                            <th>After</th>
+                            <th>Improvement</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <td>Success Rate</td>
-                            <td class="status-good">>99%</td>
-                            <td class="status-good">95-99%</td>
-                            <td class="status-bad"><95%</td>
+                            <td>Response Time</td>
+                            <td class="status-bad">24 hours</td>
+                            <td class="status-good">Instant</td>
+                            <td class="status-good">100%</td>
                         </tr>
                         <tr>
-                            <td>Avg Response Time</td>
-                            <td class="status-good"><2s</td>
-                            <td class="status-warning">2-5s</td>
-                            <td class="status-bad">>5s</td>
+                            <td>Error Rate</td>
+                            <td class="status-warning">8%</td>
+                            <td class="status-good">0.5%</td>
+                            <td class="status-good">94%</td>
                         </tr>
                         <tr>
-                            <td>Uptime</td>
-                            <td class="status-good">99.9%</td>
-                            <td class="status-good">99-99.9%</td>
-                            <td class="status-bad"><99%</td>
-                        </tr>
-                        <tr>
-                            <td>API Timeout Rate</td>
-                            <td class="status-good"><1%</td>
-                            <td class="status-warning">1-3%</td>
-                            <td class="status-bad">>3%</td>
-                        </tr>
-                        <tr>
-                            <td>Error Recovery Time</td>
-                            <td class="status-good"><5min</td>
-                            <td class="status-warning">5-30min</td>
-                            <td class="status-bad">>30min</td>
+                            <td>Staff Hours</td>
+                            <td class="status-bad">160 hrs/mo</td>
+                            <td class="status-good">10 hrs/mo</td>
+                            <td class="status-good">94%</td>
                         </tr>
                     </tbody>
                 </table>
+            </div>
+        </div>
 
-                <h3>Cost Efficiency Benchmarks</h3>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Workflow Type</th>
-                            <th>Cost per 1K Executions</th>
-                            <th>Notes</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Simple API Call</td>
-                            <td class="status-good">$0.10 - $0.50</td>
-                            <td>Webhook → HTTP → Response</td>
-                        </tr>
-                        <tr>
-                            <td>AI Chat (GPT-4o)</td>
-                            <td class="status-warning">$2.00 - $5.00</td>
-                            <td>500 tokens avg per request</td>
-                        </tr>
-                        <tr>
-                            <td>AI Analysis (Claude)</td>
-                            <td class="status-warning">$3.00 - $8.00</td>
-                            <td>1000 tokens avg per request</td>
-                        </tr>
-                        <tr>
-                            <td>Data Processing</td>
-                            <td class="status-good">$0.05 - $0.20</td>
-                            <td>Transform, filter, aggregate</td>
-                        </tr>
-                        <tr>
-                            <td>Email Automation</td>
-                            <td class="status-good">$0.20 - $0.80</td>
-                            <td>Includes email service fees</td>
-                        </tr>
-                    </tbody>
-                </table>
+        <!-- CHANGE MANAGEMENT -->
+        <div id="changes" class="tab-content">
+            <div class="card">
+                <h2>🔄 Change Management Process</h2>
 
-                <h3>AI Provider Response Times (Avg)</h3>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Provider</th>
-                            <th>Model</th>
-                            <th>Latency</th>
-                            <th>Best For</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>OpenAI</td>
-                            <td>GPT-4o</td>
-                            <td class="status-good">1-2s</td>
-                            <td>Chat, general tasks</td>
-                        </tr>
-                        <tr>
-                            <td>Anthropic</td>
-                            <td>Claude Haiku</td>
-                            <td class="status-good">0.5-1s</td>
-                            <td>Fast, simple tasks</td>
-                        </tr>
-                        <tr>
-                            <td>Anthropic</td>
-                            <td>Claude Sonnet 4.5</td>
-                            <td class="status-warning">2-4s</td>
-                            <td>Complex analysis</td>
-                        </tr>
-                        <tr>
-                            <td>Google</td>
-                            <td>Gemini 2.0 Flash</td>
-                            <td class="status-good">0.8-1.5s</td>
-                            <td>Fast, cost-effective</td>
-                        </tr>
-                        <tr>
-                            <td>OpenAI</td>
-                            <td>GPT-3.5 Turbo</td>
-                            <td class="status-good">0.5-1s</td>
-                            <td>High-volume, simple</td>
-                        </tr>
-                    </tbody>
-                </table>
-
-                <h3>Scaling Indicators</h3>
-                <div class="highlight">
-                    <strong>When to Upgrade Infrastructure:</strong>
-                    <ul style="margin-left: 5%; margin-top: 1%;">
-                        <li><strong>Executions:</strong> >100K/month → Consider dedicated hosting</li>
-                        <li><strong>Response Time:</strong> Consistently >5s → Add caching layer</li>
-                        <li><strong>API Costs:</strong> >$500/month → Optimize prompts or switch models</li>
-                        <li><strong>Data Volume:</strong> >10GB → Upgrade database tier</li>
-                        <li><strong>Concurrent Users:</strong> >50 → Load balancer needed</li>
-                    </ul>
+                <h3>7-Step Change Process</h3>
+                <div style="border-left: 3px solid #4ecdc4; padding-left: 3%; margin: 2% 0; position: relative;">
+                    <div style="position: absolute; left: -1.2%; color: #4ecdc4; font-size: 1.2rem;">●</div>
+                    <h4>Step 1: Client Submits Request</h4>
+                    <p style="font-size: 0.9rem;">Via email, Slack, or ticket with workflow name & desired change</p>
                 </div>
 
-                <h3>Resource Utilization (n8n Server)</h3>
+                <div style="border-left: 3px solid #4ecdc4; padding-left: 3%; margin: 2% 0; position: relative;">
+                    <div style="position: absolute; left: -1.2%; color: #4ecdc4; font-size: 1.2rem;">●</div>
+                    <h4>Step 2: Impact Assessment (1-2 days)</h4>
+                    <p style="font-size: 0.9rem;">Technical review, time estimate, cost calculation</p>
+                </div>
+
+                <div style="border-left: 3px solid #4ecdc4; padding-left: 3%; margin: 2% 0; position: relative;">
+                    <div style="position: absolute; left: -1.2%; color: #4ecdc4; font-size: 1.2rem;">●</div>
+                    <h4>Step 3: Client Approval</h4>
+                    <p style="font-size: 0.9rem;">Formal quote with scope, cost, timeline</p>
+                </div>
+
+                <div style="border-left: 3px solid #4ecdc4; padding-left: 3%; margin: 2% 0; position: relative;">
+                    <div style="position: absolute; left: -1.2%; color: #4ecdc4; font-size: 1.2rem;">●</div>
+                    <h4>Step 4: Development (Staging)</h4>
+                    <p style="font-size: 0.9rem;">Changes in duplicate/staging - never modify production directly</p>
+                </div>
+
+                <div style="border-left: 3px solid #4ecdc4; padding-left: 3%; margin: 2% 0; position: relative;">
+                    <div style="position: absolute; left: -1.2%; color: #4ecdc4; font-size: 1.2rem;">●</div>
+                    <h4>Step 5: Testing & Review</h4>
+                    <p style="font-size: 0.9rem;">Client tests with real data, approval required</p>
+                </div>
+
+                <div style="border-left: 3px solid #4ecdc4; padding-left: 3%; margin: 2% 0; position: relative;">
+                    <div style="position: absolute; left: -1.2%; color: #4ecdc4; font-size: 1.2rem;">●</div>
+                    <h4>Step 6: Production Deployment</h4>
+                    <p style="font-size: 0.9rem;">Low-traffic window, backup created, rollback ready</p>
+                </div>
+
+                <div style="border-left: 3px solid #4ecdc4; padding-left: 3%; margin: 2% 0; position: relative;">
+                    <div style="position: absolute; left: -1.2%; color: #4ecdc4; font-size: 1.2rem;">●</div>
+                    <h4>Step 7: Post-Deployment (24hrs)</h4>
+                    <p style="font-size: 0.9rem;">Close monitoring, client notification</p>
+                </div>
+
+                <h3 style="margin-top: 3%;">Version Control Best Practices</h3>
                 <table>
                     <thead>
                         <tr>
-                            <th>Executions/Day</th>
-                            <th>RAM</th>
-                            <th>CPU</th>
-                            <th>Storage</th>
+                            <th>Version</th>
+                            <th>Naming</th>
+                            <th>When to Use</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <td><1,000</td>
-                            <td class="status-good">512MB</td>
-                            <td class="status-good">0.5 vCPU</td>
-                            <td class="status-good">5GB</td>
+                            <td>Major (v2.0.0)</td>
+                            <td>Workflow Name v2</td>
+                            <td>Complete redesign, breaking changes</td>
                         </tr>
                         <tr>
-                            <td>1,000-10,000</td>
-                            <td class="status-warning">1GB</td>
-                            <td class="status-warning">1 vCPU</td>
-                            <td class="status-warning">10GB</td>
+                            <td>Minor (v1.5.0)</td>
+                            <td>Workflow Name v1.5</td>
+                            <td>New features, significant updates</td>
                         </tr>
                         <tr>
-                            <td>10,000-50,000</td>
-                            <td class="status-warning">2GB</td>
-                            <td class="status-warning">2 vCPU</td>
-                            <td class="status-warning">20GB</td>
-                        </tr>
-                        <tr>
-                            <td>>50,000</td>
-                            <td class="status-bad">4GB+</td>
-                            <td class="status-bad">4 vCPU+</td>
-                            <td class="status-bad">50GB+</td>
+                            <td>Patch (v1.0.1)</td>
+                            <td>Workflow Name v1.0.1</td>
+                            <td>Bug fixes, small tweaks</td>
                         </tr>
                     </tbody>
                 </table>
 
                 <div class="warning">
-                    <strong>🎯 Pro Monitoring:</strong> Set up alerts when metrics exceed "Good" thresholds. Prevents issues before clients notice.
+                    <strong>⚠️ Change Rules:</strong><br>
+                    ❌ No production changes during business hours without approval<br>
+                    ✓ Always test in staging first<br>
+                    ✓ Always have rollback plan
+                </div>
+            </div>
+        </div>
+
+        <!-- SECURITY & COMPLIANCE -->
+        <div id="security" class="tab-content">
+            <div class="card">
+                <h2>🔒 Security & Compliance</h2>
+
+                <h3>API Key Rotation Schedule</h3>
+                <div style="background: rgba(78, 205, 196, 0.05); padding: 2%; border-radius: 5px; margin: 2% 0;">
+                    <div style="padding: 1%; margin: 1% 0; border-bottom: 1px solid rgba(78, 205, 196, 0.1);">
+                        <strong>Quarterly (Every 90 days):</strong><br>
+                        <span class="badge warning">Critical</span>
+                        <ul style="margin-left: 5%; margin-top: 1%; font-size: 0.9rem;">
+                            <li>Rotate all AI provider API keys</li>
+                            <li>Update in n8n credentials manager</li>
+                            <li>Test all workflows post-rotation</li>
+                        </ul>
+                    </div>
+                    <div style="padding: 1%; margin: 1% 0;">
+                        <strong>Immediately rotate if:</strong><br>
+                        <span class="badge">Urgent</span>
+                        <ul style="margin-left: 5%; margin-top: 1%; font-size: 0.9rem;">
+                            <li>Key accidentally exposed</li>
+                            <li>Suspicious activity detected</li>
+                            <li>Team member leaves company</li>
+                        </ul>
+                    </div>
                 </div>
 
+                <h3>Security Checklist</h3>
+                <div style="background: rgba(78, 205, 196, 0.05); padding: 2%; border-radius: 5px; margin: 2% 0;">
+                    <div style="padding: 1%; margin: 1% 0; border-bottom: 1px solid rgba(78, 205, 196, 0.1);">
+                        ☐ 2FA enabled for all admin accounts
+                    </div>
+                    <div style="padding: 1%; margin: 1% 0; border-bottom: 1px solid rgba(78, 205, 196, 0.1);">
+                        ☐ Passwords min 16 chars in password manager
+                    </div>
+                    <div style="padding: 1%; margin: 1% 0; border-bottom: 1px solid rgba(78, 205, 196, 0.1);">
+                        ☐ Encrypted backups, tested quarterly
+                    </div>
+                    <div style="padding: 1%; margin: 1% 0; border-bottom: 1px solid rgba(78, 205, 196, 0.1);">
+                        ☐ SSL certificate auto-renewal configured
+                    </div>
+                    <div style="padding: 1%; margin: 1% 0;">
+                        ☐ Secrets in environment variables (never in code)
+                    </div>
+                </div>
+
+                <h3>GDPR Compliance</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Requirement</th>
+                            <th>Implementation</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Data Encryption</td>
+                            <td>AES-256 at rest, TLS 1.3 in transit</td>
+                        </tr>
+                        <tr>
+                            <td>Data Retention</td>
+                            <td>Auto-delete logs >90 days</td>
+                        </tr>
+                        <tr>
+                            <td>Access Logs</td>
+                            <td>Track all credential access</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- SCALING PLAYBOOK -->
+        <div id="scaling" class="tab-content">
+            <div class="card">
+                <h2>⚡ Scaling Playbook</h2>
+
+                <h3>When to Scale: Decision Matrix</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Metric</th>
+                            <th>Current</th>
+                            <th>Scale at</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Executions/day</td>
+                            <td><10K</td>
+                            <td class="status-warning">>50K</td>
+                            <td>Upgrade server</td>
+                        </tr>
+                        <tr>
+                            <td>Response Time</td>
+                            <td><2s</td>
+                            <td class="status-warning">>5s</td>
+                            <td>Add caching</td>
+                        </tr>
+                        <tr>
+                            <td>Database Size</td>
+                            <td><5GB</td>
+                            <td class="status-warning">>20GB</td>
+                            <td>Upgrade DB</td>
+                        </tr>
+                        <tr>
+                            <td>API Cost</td>
+                            <td><$500</td>
+                            <td class="status-warning">>$2000</td>
+                            <td>Optimize prompts</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3 style="margin-top: 3%;">Scaling Strategies</h3>
+
+                <div style="background: rgba(255, 107, 107, 0.1); border-left: 4px solid #ff6b6b; padding: 2%; margin: 1.5% 0; border-radius: 5px;">
+                    <h4>Strategy 1: Vertical Scaling (Upgrade Server)</h4>
+                    <p><strong>When:</strong> CPU >80%, response times degrading</p>
+                    <p><strong>Cost:</strong> +$20-50/month</p>
+                    <div class="code">Current: 1GB RAM, 1 vCPU
+Upgrade to: 2GB RAM, 2 vCPU
+
+Steps: Snapshot → Resize → Restart → Monitor 24hrs</div>
+                </div>
+
+                <div style="background: rgba(255, 217, 61, 0.1); border-left: 4px solid #ffd93d; padding: 2%; margin: 1.5% 0; border-radius: 5px;">
+                    <h4 style="color: #ffd93d;">Strategy 2: Optimization First (FREE)</h4>
+                    <p><strong>Try before scaling infrastructure!</strong></p>
+                    <div class="code">Quick Wins:
+- Add caching for repeated API calls
+- Batch processing instead of individual
+- Reduce AI tokens (shorter prompts)
+- Archive old data (>90 days)
+
+Expected: 30-50% cost reduction</div>
+                </div>
+
+                <h3 style="margin-top: 3%;">Migration Path</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Stage</th>
+                            <th>Executions/Day</th>
+                            <th>Setup</th>
+                            <th>Cost/mo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Small</td>
+                            <td><5,000</td>
+                            <td>Railway/DO basic</td>
+                            <td class="status-good">$50-150</td>
+                        </tr>
+                        <tr>
+                            <td>Medium</td>
+                            <td>5K-50K</td>
+                            <td>Upgraded server</td>
+                            <td class="status-warning">$150-500</td>
+                        </tr>
+                        <tr>
+                            <td>Large</td>
+                            <td>50K-200K</td>
+                            <td>n8n Cloud or multi-instance</td>
+                            <td class="status-warning">$500-2K</td>
+                        </tr>
+                        <tr>
+                            <td>Enterprise</td>
+                            <td>>200K</td>
+                            <td>n8n Enterprise</td>
+                            <td class="status-bad">$2K+</td>
+                        </tr>
+                    </tbody>
+                </table>
+
                 <div class="highlight">
-                    <strong>Benchmark Update Frequency:</strong> Review these metrics quarterly. AI provider performance and costs change rapidly in 2026.
+                    <strong>🎯 Optimize Before Scaling!</strong><br>
+                    Try caching, prompt optimization, and archiving old data before upgrading infrastructure.
+                </div>
+            </div>
+        </div>
+
+        <!-- EMERGENCY CONTACTS -->
+        <div id="emergency" class="tab-content">
+            <div class="card">
+                <h2>🚨 Emergency Contacts & Escalation</h2>
+
+                <div style="background: linear-gradient(135deg, rgba(78, 205, 196, 0.1), rgba(255, 107, 107, 0.1)); border: 2px solid #ff6b6b; border-radius: 10px; padding: 3%; margin: 2% 0; text-align: center;">
+                    <h3 style="color: #ff6b6b;">CRITICAL EMERGENCY LINE</h3>
+                    <div style="font-size: 2.5rem; color: #ff6b6b; font-weight: bold; text-shadow: 0 0 10px rgba(255, 107, 107, 0.3);">[PHONE NUMBER]</div>
+                    <div style="color: #95e1d3; font-size: 0.9rem; margin-top: 1%;">24/7 for Critical Issues Only</div>
+                    <p style="margin-top: 2%; font-size: 0.9rem;">System down, security breach, data loss</p>
+                </div>
+
+                <h3>Support Tier Structure</h3>
+
+                <div style="border-left: 4px solid #4ecdc4; background: rgba(78, 205, 196, 0.1); padding: 2%; margin: 1.5% 0; border-radius: 5px;">
+                    <h4 style="color: #4ecdc4;">Tier 1: Support Engineer</h4>
+                    <p><strong>Contact:</strong> support@[agency].com | Slack</p>
+                    <p><strong>Hours:</strong> Mon-Fri, 9am-5pm</p>
+                    <p><strong>Response:</strong> 4 hours</p>
+                    <p style="font-size: 0.9rem;">Handles: General questions, minor errors, config help</p>
+                </div>
+
+                <div style="border-left: 4px solid #ffd93d; background: rgba(255, 217, 61, 0.1); padding: 2%; margin: 1.5% 0; border-radius: 5px;">
+                    <h4 style="color: #ffd93d;">Tier 2: Senior Developer</h4>
+                    <p><strong>Contact:</strong> dev@[agency].com | Phone: [XXX-XXX-XXXX]</p>
+                    <p><strong>Hours:</strong> Mon-Fri, 8am-6pm</p>
+                    <p><strong>Response:</strong> 2 hours</p>
+                    <p style="font-size: 0.9rem;">Handles: Complex failures, API issues, performance problems</p>
+                </div>
+
+                <div style="border-left: 4px solid #ff6b6b; background: rgba(255, 107, 107, 0.1); padding: 2%; margin: 1.5% 0; border-radius: 5px;">
+                    <h4 style="color: #ff6b6b;">Tier 3: Emergency On-Call</h4>
+                    <p><strong>Contact:</strong> Emergency line: [XXX-XXX-XXXX]</p>
+                    <p><strong>Hours:</strong> 24/7 (Critical only)</p>
+                    <p><strong>Response:</strong> 30 minutes</p>
+                    <p style="font-size: 0.9rem;">Handles: Complete outage, security breach, data loss</p>
+                </div>
+
+                <h3 style="margin-top: 3%;">When to Call vs Email</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Situation</th>
+                            <th>Contact</th>
+                            <th>Response</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="status-bad">System completely down</td>
+                            <td>☎️ Emergency</td>
+                            <td>30 min</td>
+                        </tr>
+                        <tr>
+                            <td class="status-warning">Major workflow failing</td>
+                            <td>☎️ Tier 2</td>
+                            <td>2 hours</td>
+                        </tr>
+                        <tr>
+                            <td class="status-good">Single error</td>
+                            <td>💬 Tier 1 Slack</td>
+                            <td>4 hours</td>
+                        </tr>
+                        <tr>
+                            <td class="status-good">General question</td>
+                            <td>📧 Tier 1 email</td>
+                            <td>1 day</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="warning">
+                    <strong>🚨 Emergency Line Usage:</strong><br>
+                    Use ONLY for: Complete system outage, security breach, data loss<br>
+                    ❌ NOT for: Single errors, questions, feature requests
+                </div>
+            </div>
+        </div>
+
+        <!-- TESTING PROTOCOLS -->
+        <div id="testing" class="tab-content">
+            <div class="card">
+                <h2>✅ Testing Protocols</h2>
+
+                <h3>Pre-Launch Testing Checklist</h3>
+                <div style="background: rgba(78, 205, 196, 0.05); padding: 2%; border-radius: 5px; margin: 2% 0;">
+                    <div style="padding: 1%; margin: 1% 0; border-bottom: 1px solid rgba(78, 205, 196, 0.1);">
+                        <strong>☐ Phase 1: Unit Testing</strong>
+                        <ul style="margin-left: 5%; margin-top: 1%; font-size: 0.9rem;">
+                            <li>Test each node individually using "Execute Node"</li>
+                            <li>Verify output data structure</li>
+                            <li>Test with edge cases</li>
+                        </ul>
+                    </div>
+                    <div style="padding: 1%; margin: 1% 0; border-bottom: 1px solid rgba(78, 205, 196, 0.1);">
+                        <strong>☐ Phase 2: Integration Testing</strong>
+                        <ul style="margin-left: 5%; margin-top: 1%; font-size: 0.9rem;">
+                            <li>Run complete workflow with test data</li>
+                            <li>Verify node-to-node data flow</li>
+                            <li>Test error handling</li>
+                        </ul>
+                    </div>
+                    <div style="padding: 1%; margin: 1% 0; border-bottom: 1px solid rgba(78, 205, 196, 0.1);">
+                        <strong>☐ Phase 3: Load Testing</strong>
+                        <ul style="margin-left: 5%; margin-top: 1%; font-size: 0.9rem;">
+                            <li>Run 10 times in a row</li>
+                            <li>Check consistent execution times</li>
+                            <li>Monitor API rate limits</li>
+                        </ul>
+                    </div>
+                    <div style="padding: 1%; margin: 1% 0;">
+                        <strong>☐ Phase 4: User Acceptance (UAT)</strong>
+                        <ul style="margin-left: 5%; margin-top: 1%; font-size: 0.9rem;">
+                            <li>Client tests with real data</li>
+                            <li>Verify business logic correct</li>
+                            <li>Client approves before launch</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>Testing by Workflow Type</h3>
+
+                <div style="background: rgba(255, 107, 107, 0.1); border-left: 4px solid #ff6b6b; padding: 2%; margin: 1.5% 0; border-radius: 5px;">
+                    <h4>Email Automation Testing</h4>
+                    <div class="code">Test Cases:
+1. Send to yourself first
+2. Test personalization ({{name}})
+3. Check spam score
+4. Test on mobile & desktop
+5. Verify unsubscribe works
+
+Edge Cases:
+- Invalid email address?
+- Recipient mailbox full?
+- HTML doesn't render?</div>
+                </div>
+
+                <div style="background: rgba(255, 217, 61, 0.1); border-left: 4px solid #ffd93d; padding: 2%; margin: 1.5% 0; border-radius: 5px;">
+                    <h4 style="color: #ffd93d;">AI Processing Testing</h4>
+                    <div class="code">Test Cases:
+1. Typical user input
+2. Very short input (1 word)
+3. Very long input (max tokens)
+4. Special characters (!@#$%)
+5. Non-English text
+6. Measure response time (<5s)
+
+Edge Cases:
+- AI returns unexpected format?
+- API rate limit hit?
+- API timeout?</div>
+                </div>
+
+                <h3 style="margin-top: 3%;">Post-Launch Monitoring (48hrs)</h3>
+                <div class="code">Hour 0-1: Launch
+☐ First execution successful
+☐ Monitor dashboard continuously
+
+Hour 1-4:
+☐ Check every 30 minutes
+☐ Review first 10 executions
+☐ Monitor API usage
+
+Hour 4-24:
+☐ Check every 2 hours
+☐ Error rate <2%
+☐ Client spot-check
+
+After 48hrs:
+☐ Move to standard monitoring
+☐ Document any issues</div>
+
+                <div class="warning">
+                    <strong>⚠️ Testing Red Flags - STOP if you see:</strong><br>
+                    • Errors with "undefined" or "null"<br>
+                    • Execution >10 seconds<br>
+                    • Inconsistent outputs<br>
+                    • "Authentication failed" messages
                 </div>
             </div>
         </div>
@@ -2071,7 +1805,26 @@ Best,
             document.getElementById('suggestedPrice').textContent = suggestedPrice.toFixed(0);
         }
 
+        function calculateROI() {
+            const hours = parseFloat(document.getElementById('hoursSaved').value) || 0;
+            const empCost = parseFloat(document.getElementById('employeeCost').value) || 0;
+            const autoCost = parseFloat(document.getElementById('automationCost').value) || 0;
+            const setupCost = parseFloat(document.getElementById('setupCostROI').value) || 0;
+
+            const monthlySavings = (hours * empCost) - autoCost;
+            const annualSavings = monthlySavings * 12;
+            const paybackMonths = setupCost / monthlySavings;
+            const annualROI = ((annualSavings / setupCost) * 100);
+            const year1Net = annualSavings - setupCost;
+
+            document.getElementById('monthlySavings').textContent = monthlySavings.toFixed(0);
+            document.getElementById('paybackMonths').textContent = paybackMonths.toFixed(1);
+            document.getElementById('annualROI').textContent = annualROI.toFixed(0);
+            document.getElementById('year1Net').textContent = year1Net.toFixed(0);
+        }
+
         // Initialize calculator
+        calculateROI();
         calculateCosts();
     </script>
 </body>
